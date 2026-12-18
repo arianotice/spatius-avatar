@@ -1,0 +1,9 @@
+flask>=3.0,<4
+flask-cors>=4,<7
+python-dotenv>=1,<2
+requests>=2.31,<3
+gunicorn>=23,<24
+spatius==1.2.0
+livekit==1.3.0
+livekit-api==1.2.3
+websockets>=15,<17
