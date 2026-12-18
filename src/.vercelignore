@@ -1,0 +1,15 @@
+.git
+.venv
+.run
+server/.env
+**/.env
+**/.env.local
+**/.env.*
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/*.log
+**/*.tsbuildinfo
+client/dist
+Dockerfile
+railway.json

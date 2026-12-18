@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "flask",
+  "buildCommand": "node scripts/check-public.mjs",
+  "functions": {
+    "main.py": { "maxDuration": 300, "excludeFiles": "client/**" }
+  },
+  "rewrites": [{ "source": "/", "destination": "/index.html" }]
+}
